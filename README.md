@@ -33,6 +33,8 @@ Folder : `electronic_board`
 Folder : `tag_housing`
 - Contains source files for the 3D-printed housing (SolidWorks)
 
+Folder : `assembly_instructions`
+- Contains the documentation for the steps-by-steps assembly instructions ([PDF](assembly_instructions/assembly-instructions-iot-tag-v1-0-0.pdf) or [Markdown](assembly_instructions/assembly-instructions-iot-tag-v1-0-0.md) )
 
 
 ## Related ressources

@@ -1,14 +1,29 @@
-# Assembly Instructions
-# IOT Tag v1.0.0
+# Assembly Instructions - IOT Tag v1.0.0
 
-The assembly is protected by a resin housing and immersed in dielectric oil. The housing is sealed with a silicone membrane that equalises the pressure between the surrounding seawater and the internal oil bath.
+**Content**
+- [Assembly principle](#assembly-principle)
+- [Required materials and tools](#required-materials-and-tools)
+- [PCB pre-assembly](#pcb-pre-assembly)
+  - [Soldering the USB adapter](#soldering-the-usb-adapter)
+  - [Installing the BOOT reed switch](#installing-the-boot-reed-switch)
+  - [Installing the battery cut-off reed switch](#installing-the-battery-cut-off-reed-switch)
+  - [Connecting pins D8 and A3 (patch)](#connecting-pins-d8-and-a3-patch)
+- [LoRa antenna](#lora-antenna)
+- [Surfacing-detection electrodes](#surfacing-detection-electrodes)
+- [Silicone membrane moulding](#silicone-membrane-moulding)
+- [Final mounting and oil filling](#final-mounting-and-oil-filling)
+- [Functional checks](#functional-checks)
+  - [Check 01 -- Membrane integrity](#check-01----membrane-integrity)
+  - [Check 01.1 -- Membrane seal](#check-011----membrane-seal)
+  - [Check 01.2 -- Trapped air beneath the membrane](#check-012----trapped-air-beneath-the-membrane)
+  - [Check 02 -- Oil filling and degassing](#check-02----oil-filling-and-degassing)
+  - [Check 03 -- GPS antenna (legacy hardware)](#check-03----gps-antenna-legacy-hardware)
+  - [Check 03.1 -- GPS ground-plane continuity (legacy hardware)](#check-031----gps-ground-plane-continuity-legacy-hardware)
+  - [Check 03.2 -- LoRa communication](#check-032----lora-communication)
+  - [Check 06.1 -- Electrode continuity](#check-061----electrode-continuity)
+- [Storage](#storage)
 
-By balancing the internal and external pressures, the design avoids the need for a rigid pressure-resistant enclosure. The electronic components are selected to withstand high pressure, and the pressure transmitted through the membrane and oil can be measured by sensors mounted on the PCB.
-
-## Description of the IOT tag
-
-![fig01_tag_cross_section](figures/fig01_tag_cross_section.png)
-***Figure 1.** Cross-sectional view of the IOT tag.*
+---
 
 ## Assembly principle
 
@@ -17,6 +32,12 @@ Three main modules are prepared independently:
 1. **Electronic assembly:** PCB, electrical connections and battery.
 2. **Housing, antenna and sensors:** LoRa antenna, GPS antenna and ground plane (legacy), surfacing-detection electrodes and external connector.
 3. **Pressure-compensation membrane.**
+
+![fig01_tag_cross_section](figures/fig01_tag_cross_section.png)
+***Figure 1a.** Cross-sectional view of the IOT tag.*
+
+![fig01_iot_board](figures/iot_board.png)
+***Figure 1b.** The IOT tag electronic board. Dimension: 20.7 x 37.5 mm. Components: (1) On-board ceramic LoRa antenna (2) External LoRa antenna uFl connector (3) MCU (4) 30 bar pressure sensor (5) 1 bar pressure sensor (6) E-compass (7) Ligth sensor (8) 8 MB flash memory (9) GNSS module (10) Battery charger.*
 
 ## Required materials and tools
 
